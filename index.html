@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Luxury Interior Design & Premium Furniture</title>
+    <meta name="description" content="Experience ultra-modern luxury interior design and curated premium furniture. Full-service architectural design and bespoke home decor solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-outline"></div>
+
+    <button class="back-to-top" id="backToTopBtn" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <div id="loading-screen">
+        <div class="loader-content">
+            <h1 class="loader-logo">AURA</h1>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <header id="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo">AURA<span>.</span></a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#shop" class="nav-link">Shop</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="cart-icon-wrapper" id="cartToggleBtn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadgeCount">0</span>
+                </div>
+                <div class="hamburger" id="mobileMenuBtn">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero-section">
+            <div class="hero-bg-parallax" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Elevating Spaces <br><span class="typing-text-target"></span></h1>
+                <p class="hero-subtitle">Bespoke high-end architectural concepts, intentional space layout planning, and premium master-crafted home furniture lines tailored for visionary modern living.</p>
+                <div class="hero-cta-group">
+                    <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                    <a href="#shop" class="btn btn-secondary">Shop Furniture</a>
+                </div>
+            </div>
+
+            <div class="floating-card-container">
+                <div class="floating-stat-card animate-on-scroll">
+                    <i class="fas fa-gem"></i>
+                    <div>
+                        <h4>Ultra Luxury Standard</h4>
+                        <p>Certified Artisanal Sourcing</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span class="mouse-wheel"></span>
+                <p>Scroll Down</p>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="500">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="1200">0</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="50">0</h3>
+                    <p>Design Awards</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Our Heritage</span>
+                    <h2>Architects of Timeless Luxury</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text-content animate-on-scroll slide-left">
+                        <h3>Crafting Sophisticated Living Experiences Since 2011</h3>
+                        <p>At AURA, we believe an interior design narrative must represent an authentic alignment of spatial beauty and seamless modern utility. Our award-winning studio collaborates globally with industry pioneers to forge environments that challenge standard expectations.</p>
+                        <div class="about-mv-cards">
+                            <div class="mv-card">
+                                <h4>Our Mission</h4>
+                                <p>To bring high-end artistic clarity and structural integrity to custom corporate interiors and masterfully realized custom estates.</p>
+                            </div>
+                            <div class="mv-card">
+                                <h4>Our Vision</h4>
+                                <p>Setting world-class benchmarks for luxury residential developments utilizing sustainable processes and dynamic technologies.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image-wrapper animate-on-scroll slide-right">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="Lead Luxury Designer" class="main-about-img" loading="lazy">
+                        <div class="experience-badge-graphic">
+                            <h5>15+</h5>
+                            <p>Years of Global Elite Design Mastery</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services-section section-padding">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-title">Comprehensive Capabilities</span>
+                    <h2>Bespoke Architectural Services</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon"><i class="fas fa-home"></i></div>
+                        <h3>Residential Design</h3>
+                        <p>Full-scale ultra-luxury transformations for penthouses, beachfront villas, and private estates worldwide.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon"><i class="fas fa-building"></i></div>
+                        <h3>Commercial Design</h3>
+                        <p>High-end hospitality lounges, experiential retail stores, and luxury brand showrooms designed to scale brand identity.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                        <h3>Office Interiors</h3>
+                        <p>Executive corporate suites blending dynamic ergonomic configurations with sleek, professional aesthetics.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Renovation</h3>
+                        <p>Complete historical and classic preservation, adapting outdated structures into functional contemporary marvels.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>Space Planning</h3>
+                        <p>Algorithmic physical space maps designed to maximize daily practical pathways and structural efficiency.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon"><i class="fas fa-couch"></i></div>
+                        <h3>Furniture Customization</h3>
+                        <p>Bespoke commissions built using top-tier stones, certified rare lumbers, and tailored fabrics.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon"><i class="fas fa-cubes"></i></div>
+                        <h3>3D Visualization</h3>
+                        <p>Hyper-realistic, cinematic spatial renders detailing precise physics-based light behavior before excavation.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll">
+                        <div class="service-icon"><i class="fas fa-vr-cardboard"></i></div>
+                        <h3>Smart Home Design</h3>
+                        <p>Seamless integrations connecting architectural layout blueprints with automated environments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Portfolio of Excellence</span>
+                    <h2>Featured Curated Work</h2>
+                </div>
+                
+                <div class="filter-btn-group">
+                    <button class="project-filter-btn active" data-filter="all">All Projects</button>
+                    <button class="project-filter-btn" data-filter="living-room">Living Room</button>
+                    <button class="project-filter-btn" data-filter="bedroom">Bedroom</button>
+                    <button class="project-filter-btn" data-filter="kitchen">Kitchen</button>
+                    <button class="project-filter-btn" data-filter="office">Office</button>
+                    <button class="project-filter-btn" data-filter="commercial">Commercial</button>
+                    <button class="project-filter-btn" data-filter="villas">Luxury Villas</button>
+                </div>
+
+                <div class="projects-gallery-grid">
+                    <div class="project-card-wrapper" data-category="living-room">
+                        <div class="project-inner-card" onclick="openProjectModal('The Obsidian Lounge', 'Living Room', 'Milan, Italy', 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80', 'An exercise in minimalist luxury, featuring rich monolithic concrete applications balanced with tailored velvet and warm accent lighting layers.')">
+                            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Obsidian Lounge" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="overlay-meta">
+                                    <span class="proj-cat">Living Room</span>
+                                    <h4>The Obsidian Lounge</h4>
+                                    <span class="proj-loc"><i class="fas fa-map-marker-alt"></i> Milan, Italy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-wrapper" data-category="bedroom">
+                        <div class="project-inner-card" onclick="openProjectModal('Serene Sanctuary Suites', 'Bedroom', 'Kyoto, Japan', 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80', 'Bringing authentic structural zen philosophies into modern luxury living rooms, using rich white oak framing paired with soft woven materials.')">
+                            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=80" alt="Serene Sanctuary Suites" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="overlay-meta">
+                                    <span class="proj-cat">Bedroom</span>
+                                    <h4>Serene Sanctuary Suites</h4>
+                                    <span class="proj-loc"><i class="fas fa-map-marker-alt"></i> Kyoto, Japan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-wrapper" data-category="kitchen">
+                        <div class="project-inner-card" onclick="openProjectModal('The Marble Culinary Hub', 'Kitchen', 'Paris, France', 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80', 'Premium, seamless Calacatta gold marble island slabs configured alongside masterfully concealed smart appliances.')">
+                            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80" alt="Marble Culinary Hub" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="overlay-meta">
+                                    <span class="proj-cat">Kitchen</span>
+                                    <h4>The Marble Culinary Hub</h4>
+                                    <span class="proj-loc"><i class="fas fa-map-marker-alt"></i> Paris, France</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-wrapper" data-category="office">
+                        <div class="project-inner-card" onclick="openProjectModal('Apex Executive Hub', 'Office', 'Manhattan, NY', 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80', 'Polished, dynamic steel accents unified with premium walnut details to craft an empowering focus environment for executive leadership teams.')">
+                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Apex Executive Hub" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="overlay-meta">
+                                    <span class="proj-cat">Office</span>
+                                    <h4>Apex Executive Hub</h4>
+                                    <span class="proj-loc"><i class="fas fa-map-marker-alt"></i> Manhattan, NY</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-wrapper" data-category="commercial">
+                        <div class="project-inner-card" onclick="openProjectModal('The Velvet Atelier Hotel', 'Commercial', 'London, UK', 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80', 'An expansive commercial boutique entry hall blending classic architectural crown moldings with custom post-modern furniture accents.')">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="The Velvet Atelier" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="overlay-meta">
+                                    <span class="proj-cat">Commercial</span>
+                                    <h4>The Velvet Atelier Hotel</h4>
+                                    <span class="proj-loc"><i class="fas fa-map-marker-alt"></i> London, UK</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-wrapper" data-category="villas">
+                        <div class="project-inner-card" onclick="openProjectModal('The Monolith Estate', 'Luxury Villas', 'Santorini, Greece', 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80', 'A clifftop architectural dream integrating organic stone structures with crystal clear horizon-pool framing elements.')">
+                            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80" alt="Monolith Estate" loading="lazy">
+                            <div class="project-hover-overlay">
+                                <div class="overlay-meta">
+                                    <span class="proj-cat">Luxury Villas</span>
+                                    <h4>The Monolith Estate</h4>
+                                    <span class="proj-loc"><i class="fas fa-map-marker-alt"></i> Santorini, Greece</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="comparison-section section-padding">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-title">Spatial Transformations</span>
+                    <h2>Visual Architecture Case Study</h2>
+                </div>
+                <div class="comparison-slider-wrapper" id="beforeAfterSlider">
+                    <div class="img-layer before-layer">
+                        <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=1200&q=80" alt="Before Restoration">
+                        <div class="slider-label label-before">Unfinished Layout Blueprint</div>
+                    </div>
+                    <div class="img-layer after-layer">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80" alt="After Elite Design Treatment">
+                        <div class="slider-label label-after">AURA Luxury Completion</div>
+                    </div>
+                    <div class="slider-handle">
+                        <div class="handle-line"></div>
+                        <div class="handle-button"><i class="fas fa-ew-arrows-alt"></i></div>
+                        <div class="handle-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="timeline-section section-padding">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-title">The Path to Perfection</span>
+                    <h2>Our Methodical Execution Strategy</h2>
+                </div>
+                <div class="timeline-container">
+                    <div class="timeline-step animate-on-scroll">
+                        <div class="timeline-badge">01</div>
+                        <div class="timeline-card">
+                            <h4>Consultation</h4>
+                            <p>An exhaustive introductory alignment to capture architectural taste parameters, operational requirements, and asset investment scale.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step animate-on-scroll">
+                        <div class="timeline-badge">02</div>
+                        <div class="timeline-card">
+                            <h4>Planning</h4>
+                            <p>Developing strict technical spatial wireframes, optimizing traffic layout efficiency, and outlining material target sheets.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step animate-on-scroll">
+                        <div class="timeline-badge">03</div>
+                        <div class="timeline-card">
+                            <h4>Concept Creation</h4>
+                            <p>Meticulously selecting curated material mood boards, bespoke fabric pairings, and structural raw material accents for initial client signature.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step animate-on-scroll">
+                        <div class="timeline-badge">04</div>
+                        <div class="timeline-card">
+                            <h4>3D Visualization</h4>
+                            <p>Generating hyper-realistic volumetric interior light models to provide absolute clarity prior to operational field launches.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step animate-on-scroll">
+                        <div class="timeline-badge">05</div>
+                        <div class="timeline-card">
+                            <h4>Execution</h4>
+                            <p>Direct deployment of vetted structural trade teams, millworkers, and installation project managers under elite studio design overview.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-step animate-on-scroll">
+                        <div class="timeline-badge">06</div>
+                        <div class="timeline-card">
+                            <h4>Final Delivery</h4>
+                            <p>White-glove deep detail processing, curated artwork placement installations, and structural key handoff for immediate enjoyment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="shop" class="shop-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">The Curated Catalog</span>
+                    <h2>E-Commerce Showcase & Flagship Furniture</h2>
+                </div>
+
+                <div class="shop-controls-bar">
+                    <div class="search-input-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="productSearchInput" placeholder="Search curated products...">
+                    </div>
+                    <div class="shop-categories-scroller">
+                        <button class="shop-cat-btn active" data-shop-cat="all">All Items</button>
+                        <button class="shop-cat-btn" data-shop-cat="sofas">Sofas</button>
+                        <button class="shop-cat-btn" data-shop-cat="chairs">Chairs</button>
+                        <button class="shop-cat-btn" data-shop-cat="tables">Tables</button>
+                        <button class="shop-cat-btn" data-shop-cat="lighting">Lighting</button>
+                        <button class="shop-cat-btn" data-shop-cat="decor">Decor</button>
+                        <button class="shop-cat-btn" data-shop-cat="storage">Storage</button>
+                    </div>
+                    <div class="sort-select-box">
+                        <label for="shopSortSelect" class="sr-only">Sort Products</label>
+                        <select id="shopSortSelect">
+                            <option value="popular">Popularity</option>
+                            <option value="low-high">Price: Low to High</option>
+                            <option value="high-low">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-catalog-grid" id="catalogDisplayGrid">
+                    </div>
+            </div>
+        </section>
+
+        <section class="checkout-display-section section-padding hidden-element" id="checkoutSectionWrapper">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Secure Premium Escrow Checkout</h2>
+                </div>
+                <div class="checkout-split-layout">
+                    <form class="checkout-billing-form" id="billingDataForm" onsubmit="handleOrderSubmission(event)">
+                        <h3>Shipping & Delivery Meta</h3>
+                        <div class="form-input-pair-grid">
+                            <div class="form-input-field">
+                                <label>Full Name *</label>
+                                <input type="text" required placeholder="Alexander Vance">
+                            </div>
+                            <div class="form-input-field">
+                                <label>Email Address *</label>
+                                <input type="email" required placeholder="alex@vance.com">
+                            </div>
+                        </div>
+                        <div class="form-input-pair-grid">
+                            <div class="form-input-field">
+                                <label>Phone *</label>
+                                <input type="tel" required placeholder="+1 (555) 019-2834">
+                            </div>
+                            <div class="form-input-field">
+                                <label>Street Destination Address *</label>
+                                <input type="text" required placeholder="742 Evergreen Terrace">
+                            </div>
+                        </div>
+                        <div class="form-input-trio-grid">
+                            <div class="form-input-field">
+                                <label>City *</label>
+                                <input type="text" required placeholder="Beverly Hills">
+                            </div>
+                            <div class="form-input-field">
+                                <label>State *</label>
+                                <input type="text" required placeholder="CA">
+                            </div>
+                            <div class="form-input-field">
+                                <label>Zip Code *</label>
+                                <input type="text" required placeholder="90210">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width-btn">Authorize Bespoke Order Procurement</button>
+                    </form>
+
+                    <div class="checkout-order-summary-card">
+                        <h3>Order Manifest Summary</h3>
+                        <div class="summary-items-basket-list" id="checkoutSummaryItemsTarget">
+                            </div>
+                        <div class="coupon-entry-wrapper">
+                            <input type="text" id="couponCodeInputField" placeholder="PROUDOWNER10">
+                            <button class="btn btn-secondary" onclick="applyDiscountCouponCode()">Apply</button>
+                        </div>
+                        <div class="financial-breakdown-ledger">
+                            <div class="financial-line"><span>Subtotal</span><span id="checkoutSubtotalPrice">₹0.00</span></div>
+                            <div class="financial-line"><span>Insured Premium Shipping</span><span id="checkoutShippingPrice">₹0.00</span></div>
+                            <div class="financial-line text-highlight-gold"><span>Active Studio Reduction</span><span id="checkoutDiscountPrice">-₹0.00</span></div>
+                            <hr>
+                            <div class="financial-line structural-total"><span>Total Liability Balance</span><span id="checkoutGrandTotalPrice">₹0.00</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-title">Patron Evaluations</span>
+                    <h2>Verified Endorsements</h2>
+                </div>
+                <div class="testimonial-carousel-container">
+                    <div class="testimonial-track-wrapper" id="testimonialTrack">
+                        <div class="testimonial-slide">
+                            <div class="testimonial-inner-box">
+                                <div class="rating-stars-row">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-body-text">"AURA successfully executed our complete commercial high-rise renovation on schedule. Their architectural team maintains a profound understanding of luxury spatial dynamics and physics-based light behavior."</p>
+                                <div class="patron-identity-row">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Marcus Vance" loading="lazy">
+                                    <div>
+                                        <h5>Marcus Vance</h5>
+                                        <p>Vance Corporation Executive Director</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-slide">
+                            <div class="testimonial-inner-box">
+                                <div class="rating-stars-row">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <p class="testimonial-body-text">"The bespoke furniture craftsmanship is absolutely peerless. Every raw timber intersection and tailored stitch on our sectional screams absolute world-class curation. Beyond thrilled."</p>
+                                <div class="patron-identity-row">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Evelyn Thorne" loading="lazy">
+                                    <div>
+                                        <h5>Evelyn Thorne</h5>
+                                        <p>Private Estate Owner, Malibu</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-dot-navigation" id="carouselDotNav">
+                        </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">The Creative Elite</span>
+                    <h2>Master Designers & Architects</h2>
+                </div>
+                <div class="team-cards-grid">
+                    <div class="team-profile-card animate-on-scroll">
+                        <div class="team-img-frame">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Julian Sterling" loading="lazy">
+                            <div class="team-social-overlay">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <h4>Julian Sterling</h4>
+                        <p>Principal Spatial Architect</p>
+                    </div>
+                    <div class="team-profile-card animate-on-scroll">
+                        <div class="team-img-frame">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Sienna Brooks" loading="lazy">
+                            <div class="team-social-overlay">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <h4>Sienna Brooks</h4>
+                        <p>Director of Furniture Development</p>
+                    </div>
+                    <div class="team-profile-card animate-on-scroll">
+                        <div class="team-img-frame">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80" alt="Armand DuPont" loading="lazy">
+                            <div class="team-social-overlay">
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <h4>Armand DuPont</h4>
+                        <p>Lead 3D Environmental Engine Lead</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section section-padding">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="sub-title">Frequent Process Queries</span>
+                    <h2>Client Operations Framework FAQ</h2>
+                </div>
+                <div class="faq-accordion-container">
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span>What geographical parameters does your luxury studio service accommodate?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-panel">
+                            <p>Our residential architecture and space layout implementation teams travel globally. We maintain regional procurement partner offices across Milan, Paris, New York, and Tokyo to handle localized building compliance processes smoothly.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span>What is the standard production timeline for a customized custom sofa commission?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-panel">
+                            <p> Bespoke furniture fabrication cycles typically span 6 to 12 weeks depending entirely on structural stone selections, metal treatments, or imports of rare certified textiles.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" aria-expanded="false">
+                            <span>How does the interactive Before/After planning phase protect my property investment?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-panel">
+                            <p>We generate hyper-detailed photorealistic 3D light models based on physical architectural space mappings. This guarantees absolute structural design validation, preventing unexpected teardown adjustments or construction overruns during onsite execution phases.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Initiate Procurement</span>
+                    <h2>Commence Your Structural Project</h2>
+                </div>
+                <div class="contact-split-grid">
+                    <form class="contact-studio-form" onsubmit="handleContactSubmission(event)">
+                        <div class="form-input-pair-grid">
+                            <div class="form-input-field">
+                                <label>Your Name *</label>
+                                <input type="text" required placeholder="Lord Sterling">
+                            </div>
+                            <div class="form-input-field">
+                                <label>Direct Email Address *</label>
+                                <input type="email" required placeholder="sterling@estate.com">
+                            </div>
+                        </div>
+                        <div class="form-input-pair-grid">
+                            <div class="form-input-field">
+                                <label>Contact Phone</label>
+                                <input type="tel" placeholder="+44 20 7946 0958">
+                            </div>
+                            <div class="form-input-field">
+                                <label>Target Structural Service Required *</label>
+                                <select required>
+                                    <option value="">Select Domain Category...</option>
+                                    <option value="residential">Residential Full Estate Master Transformation</option>
+                                    <option value="commercial">Commercial Brand Experiential Showroom</option>
+                                    <option value="furniture">Bespoke Furniture Line Commissioning</option>
+                                    <option value="consultation">Virtual Spatial Layout Review</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-input-field">
+                            <label>Architectural Brief Manifest *</label>
+                            <textarea required rows="6" placeholder="Describe the spatial scale, physical challenges, and aesthetic target directives..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Transmit Encrypted Brief</button>
+                    </form>
+                    
+                    <div class="contact-data-sidebar">
+                        <div class="sidebar-info-block">
+                            <h4>The Design Headquarters</h4>
+                            <p>420 Obsidian Boulevard, Suite 900,<br>Elite Design District, MH 400001</p>
+                        </div>
+                        <div class="sidebar-info-block">
+                            <h4>Direct Studio Line</h4>
+                            <p>+91 22 5557 9104<br>concierge@aura-interiors.com</p>
+                        </div>
+                        <div class="sidebar-info-block">
+                            <h4>Operational Matrix Hours</h4>
+                            <p>Monday Through Friday: 09:00 - 19:00<br>Saturday Sessions By Formal Invitation Only</p>
+                        </div>
+                        <div class="sidebar-social-row">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-placeholder-section">
+            <div class="simulated-map-element">
+                <div class="map-glass-card">
+                    <i class="fas fa-crosshairs"></i>
+                    <h4>AURA Global Atelier Hub</h4>
+                    <p>Secure GPS Coordinates Validated | Secure Entry Verification Active</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="modal-overlay-blur-frame id-modal-hidden" id="productQuickViewModal">
+        <div class="modal-glass-container">
+            <button class="modal-close-trigger" onclick="closeProductModal()">&times;</button>
+            <div id="modalDynamicTargetContent">
+                </div>
+        </div>
+    </div>
+
+    <div class="shopping-cart-drawer-panel id-cart-hidden" id="shoppingCartDrawer">
+        <div class="drawer-header-row">
+            <h3>Your Selected Commissions</h3>
+            <button class="drawer-close-trigger" id="cartDrawerCloseBtn">&times;</button>
+        </div>
+        <div class="drawer-items-scroll-basket" id="drawerCartItemsTarget">
+            </div>
+        <div class="drawer-financial-footer">
+            <div class="drawer-subtotal-line">
+                <span>Subtotal Balance</span>
+                <span id="drawerSubtotalPriceTarget">₹0.00</span>
+            </div>
+            <button class="btn btn-primary full-width-btn" onclick="navigateToCheckoutSection()">Proceed To Checkout Framework</button>
+        </div>
+    </div>
+
+    <div class="modal-overlay-blur-frame id-modal-hidden" id="projectDetailsModal">
+        <div class="modal-glass-container project-modal-layout">
+            <button class="modal-close-trigger" onclick="closeProjectModal()">&times;</button>
+            <div class="project-modal-split-grid">
+                <img src="" id="projectModalImg" alt="Project Large Render">
+                <div class="project-modal-text-content">
+                    <span id="projectModalCat" class="sub-title">Category</span>
+                    <h3 id="projectModalTitle">Project Title</h3>
+                    <p id="projectModalLoc" class="location-stamp"><i class="fas fa-map-marker-alt"></i> Location</p>
+                    <hr>
+                    <p id="projectModalDesc">Full detailed architectural project brief narrative information will propagate into this structural block element context.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="luxury-main-footer">
+        <div class="container footer-top-grid">
+            <div class="footer-brand-column">
+                <a href="#" class="logo">AURA<span>.</span></a>
+                <p>Formulating timeless world-class physical space narratives through authentic material applications and elite interior design execution strategies.</p>
+            </div>
+            <div class="footer-links-column">
+                <h4>System Domains</h4>
+                <a href="#home">Home Base</a>
+                <a href="#about">Our Heritage</a>
+                <a href="#services">Capabilities</a>
+                <a href="#projects">Project Archive</a>
+            </div>
+            <div class="footer-links-column">
+                <h4>Bespoke Catalogs</h4>
+                <a href="#shop">Luxury Sofas</a>
+                <a href="#shop">Artisanal Chairs</a>
+                <a href="#shop">Bespoke Lighting</a>
+                <a href="#shop">Custom Storage</a>
+            </div>
+            <div class="footer-newsletter-column">
+                <h4>Studio Dispatches</h4>
+                <p>Register to receive private viewing access keys to unreleased architectural project completions.</p>
+                <form class="footer-newsletter-form" onsubmit="event.preventDefault(); alert('Transmission Successful. Welcome to the Inner Circle.'); this.reset();">
+                    <label for="newsletterEmail" class="sr-only">Email Address</label>
+                    <input type="email" id="newsletterEmail" required placeholder="curator@mansion.com">
+                    <button type="submit" aria-label="Subscribe"><i class="fas fa-chevron-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="container footer-bottom-compliance">
+            <p>&copy; 2026 AURA Luxury Architectural Atelier Consortium. All Structural Assets Reserved Intact.</p>
+            <div class="compliance-links-row">
+                <a href="#">Privacy Protocol</a>
+                <a href="#">Bespoke Escrow Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
